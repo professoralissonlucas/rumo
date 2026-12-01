@@ -1,0 +1,154 @@
+[
+  {
+    "id": "demo-portugues-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Português",
+    "topic": "Interpretação de texto",
+    "difficulty": "Introdutório",
+    "statement": "Leia a frase: “A biblioteca abriu as portas, mas foi a curiosidade que levou os leitores para dentro.” Qual ideia é sugerida pelo trecho?",
+    "options": [
+      "A curiosidade pode motivar a busca pelo conhecimento.",
+      "As bibliotecas devem permanecer fechadas.",
+      "Os leitores preferem estudar em casa.",
+      "A leitura depende apenas de regras."
+    ],
+    "answer": 0,
+    "explanation": "A frase usa uma imagem figurada: a biblioteca abre fisicamente as portas, enquanto a curiosidade funciona como motivação para que as pessoas entrem e explorem o conhecimento."
+  },
+  {
+    "id": "demo-matematica-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficulty": "Introdutório",
+    "statement": "Uma estudante resolveu 20 questões em uma semana e 25 na semana seguinte. Qual foi o aumento percentual no número de questões?",
+    "options": ["5%", "20%", "25%", "45%"],
+    "answer": 2,
+    "explanation": "O aumento foi de 25 − 20 = 5 questões. Para calcular o percentual em relação à quantidade inicial: 5 ÷ 20 = 0,25, ou seja, 25%."
+  },
+  {
+    "id": "demo-historia-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "História",
+    "topic": "Fontes históricas",
+    "difficulty": "Introdutório",
+    "statement": "Ao pesquisar a história de um bairro, uma turma entrevista moradores antigos e consulta fotografias. Como esses materiais podem contribuir para a pesquisa?",
+    "options": [
+      "São fontes que ajudam a construir interpretações sobre o passado.",
+      "Comprovam que todas as lembranças são idênticas.",
+      "Substituem a análise e a comparação de informações.",
+      "Impedem que diferentes perspectivas sejam consideradas."
+    ],
+    "answer": 0,
+    "explanation": "Relatos e fotografias são fontes históricas. A análise crítica, o cruzamento entre materiais e a consideração de perspectivas diferentes ajudam a construir interpretações sobre o passado."
+  },
+  {
+    "id": "demo-geografia-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficulty": "Intermediário",
+    "statement": "Uma cidade cresce rapidamente, mas o acesso ao transporte público não acompanha esse crescimento. Qual consequência pode ocorrer?",
+    "options": [
+      "Redução automática das distâncias entre bairros.",
+      "Aumento do tempo de deslocamento para parte da população.",
+      "Desaparecimento das desigualdades urbanas.",
+      "Fim da necessidade de planejamento urbano."
+    ],
+    "answer": 1,
+    "explanation": "Quando o transporte público não acompanha a expansão da cidade, os trajetos podem ficar mais longos e demorados, sobretudo para quem depende desse serviço. O planejamento urbano considera a integração entre moradia, trabalho e mobilidade."
+  },
+  {
+    "id": "demo-filosofia-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Filosofia",
+    "topic": "Ética",
+    "difficulty": "Intermediário",
+    "statement": "Uma pessoa decide avaliar uma informação antes de compartilhá-la, considerando possíveis consequências para outras pessoas. Essa atitude se relaciona principalmente à reflexão sobre:",
+    "options": ["A ética das ações e suas consequências.", "A memorização de datas históricas.", "A classificação dos seres vivos.", "A representação matemática de dados."],
+    "answer": 0,
+    "explanation": "A ética investiga ações, valores e responsabilidades. Refletir sobre os efeitos de uma decisão para outras pessoas é uma forma de pensar sobre responsabilidade e convivência."
+  },
+  {
+    "id": "demo-sociologia-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Sociologia",
+    "topic": "Cultura e sociedade",
+    "difficulty": "Introdutório",
+    "statement": "Uma comunidade transmite às novas gerações seus modos de celebrar, cozinhar e contar histórias. Essas práticas são exemplos de:",
+    "options": ["Práticas culturais aprendidas e compartilhadas socialmente.", "Características que não se transformam ao longo do tempo.", "Fenômenos exclusivamente individuais.", "Regras universais sem relação com a sociedade."],
+    "answer": 0,
+    "explanation": "Práticas culturais são aprendidas e compartilhadas em contextos sociais. Elas podem ser transmitidas entre gerações e também mudar ao longo do tempo."
+  },
+  {
+    "id": "demo-biologia-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficulty": "Introdutório",
+    "statement": "Em uma cadeia alimentar formada por capim, gafanhoto e sapo, qual organismo é produtor?",
+    "options": ["O capim.", "O gafanhoto.", "O sapo.", "Todos são consumidores."],
+    "answer": 0,
+    "explanation": "O capim é produtor porque realiza fotossíntese e produz matéria orgânica. O gafanhoto e o sapo são consumidores, pois obtêm energia alimentando-se de outros organismos."
+  },
+  {
+    "id": "demo-fisica-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Física",
+    "topic": "Velocidade média",
+    "difficulty": "Intermediário",
+    "statement": "Um ciclista percorre 12 km em 1 hora, mantendo velocidade média constante. Quanto tempo levaria para percorrer 30 km nessa mesma velocidade?",
+    "options": ["1 h 30 min.", "2 h.", "2 h 30 min.", "3 h."],
+    "answer": 2,
+    "explanation": "A velocidade média é 12 km/h. Para percorrer 30 km: tempo = distância ÷ velocidade = 30 ÷ 12 = 2,5 horas, isto é, 2 horas e 30 minutos."
+  },
+  {
+    "id": "demo-quimica-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Química",
+    "topic": "Misturas",
+    "difficulty": "Introdutório",
+    "statement": "Ao misturar água e areia em um recipiente, após algum tempo é possível observar fases diferentes. Essa mistura é classificada como:",
+    "options": ["Homogênea, pois apresenta uma única fase.", "Heterogênea, pois apresenta mais de uma fase.", "Uma substância pura simples.", "Um elemento químico."],
+    "answer": 1,
+    "explanation": "A areia não se dissolve na água e pode ser distinguida dela. Como a mistura apresenta mais de uma fase visível, é classificada como heterogênea."
+  },
+  {
+    "id": "demo-literatura-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Literatura",
+    "topic": "Figuras de linguagem",
+    "difficulty": "Introdutório",
+    "statement": "Na frase “A cidade acordou apressada”, qual recurso expressivo atribui uma ação humana à cidade?",
+    "options": ["Personificação.", "Onomatopeia.", "Comparação explícita.", "Eufemismo."],
+    "answer": 0,
+    "explanation": "A personificação atribui características ou ações humanas a seres não humanos. Nesse caso, a cidade é apresentada como se pudesse acordar e sentir pressa."
+  },
+  {
+    "id": "demo-ingles-01",
+    "exam": "Demonstrativa",
+    "year": null,
+    "subject": "Inglês",
+    "topic": "Compreensão de texto",
+    "difficulty": "Introdutório",
+    "statement": "A sign at a community garden says: “Please take only what you need and leave some fruit for others.” What is the sign asking visitors to do?",
+    "options": [
+      "Share the garden's fruit considerately.",
+      "Take all the fruit home.",
+      "Stop visiting the garden.",
+      "Plant flowers instead of fruit."
+    ],
+    "answer": 0,
+    "explanation": "A placa pede que cada pessoa pegue apenas o que precisa e deixe frutas para os outros. A ideia central é compartilhar os recursos do jardim com consideração."
+  }
+]

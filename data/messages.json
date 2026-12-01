@@ -1,0 +1,27 @@
+{
+  "correct": [
+    "Excelente! Mais uma questão compreendida.",
+    "Boa! Seu raciocínio te trouxe até aqui.",
+    "Acertar também é perceber o quanto você está aprendendo."
+  ],
+  "incorrect": [
+    "Errar faz parte do aprendizado. Aproveite a resolução para compreender o conteúdo.",
+    "Tudo bem não acertar agora. A explicação é um próximo passo.",
+    "Uma resposta não define seu caminho. Vamos aprender com esta questão."
+  ],
+  "streak": [
+    "Você está construindo conhecimento questão por questão. Continue no seu ritmo.",
+    "Olha só o caminho que você já percorreu. Uma pausa também faz parte.",
+    "Cada questão traz uma nova oportunidade de aprender."
+  ],
+  "finished": [
+    "Independentemente do resultado, você dedicou tempo ao seu aprendizado. Isso também representa evolução.",
+    "Você chegou até aqui e isso merece reconhecimento. Leve os aprendizados para a próxima etapa.",
+    "Um simulado é um retrato de hoje, não um limite para amanhã."
+  ],
+  "returning": [
+    "Que bom ter você por aqui de novo. Vamos no seu ritmo?",
+    "Seu espaço de estudo está aqui quando você quiser continuar.",
+    "Bom te ver por aqui. Cada pequeno passo conta."
+  ]
+}

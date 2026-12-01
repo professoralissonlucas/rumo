@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="Um espaço gratuito e acolhedor para estudar para o ENEM e os vestibulares.">
+  <title>Rumo — estudar no seu ritmo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" data-view="home" aria-label="Rumo, início">
+        <span class="brand-mark" aria-hidden="true">r.</span>
+        <span>rumo<span class="brand-dot">.</span></span>
+      </a>
+      <p class="side-label">ESPAÇO DE ESTUDO</p>
+      <nav class="side-nav">
+        <button class="nav-link active" type="button" data-view="home"><span class="nav-icon">⌂</span>Início</button>
+        <button class="nav-link" type="button" data-view="study"><span class="nav-icon">✳</span>Modo estudo</button>
+        <button class="nav-link" type="button" data-view="simulator"><span class="nav-icon">◷</span>Simulados</button>
+        <button class="nav-link" type="button" data-view="bank"><span class="nav-icon">▤</span>Questões</button>
+        <button class="nav-link" type="button" data-view="performance"><span class="nav-icon">↗</span>Meu progresso</button>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-spark" aria-hidden="true">✦</span>
+        <p>Seu caminho é único.<br><strong>Vá no seu ritmo.</strong></p>
+      </div>
+      <div class="sidebar-bottom"><span class="online-dot"></span>Gratuito e feito para você</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">r.</span> rumo<span class="brand-dot">.</span></div>
+        <p class="topbar-greeting">Um passo de cada vez <span aria-hidden="true">🌿</span></p>
+        <button type="button" class="reset-button" data-action="reset">↺ <span>Reiniciar progresso</span></button>
+      </header>
+
+      <section class="view active" id="view-home" aria-labelledby="home-title">
+        <div class="welcome-banner">
+          <div class="welcome-copy">
+            <p class="eyebrow">UM ESPAÇO PARA APRENDER</p>
+            <h1 id="home-title">Seu futuro se constrói<br> <span>no seu tempo.</span></h1>
+            <p>Pratique, descubra e evolua. Cada questão é uma oportunidade de chegar mais perto do que você deseja.</p>
+            <div class="welcome-actions">
+              <button class="button button-light" type="button" data-view="study">Começar a estudar <span aria-hidden="true">→</span></button>
+              <button class="text-button light-text" type="button" data-view="simulator">Conhecer os simulados <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="art-sun"></div><div class="art-book">✳</div><div class="art-stem"></div>
+            <span class="art-star star-one">✦</span><span class="art-star star-two">✳</span>
+            <span class="art-caption">florescer<br>leva tempo</span>
+          </div>
+          <div class="banner-grain" aria-hidden="true"></div>
+        </div>
+
+        <div class="section-title-row">
+          <div><p class="eyebrow">SEU ESPAÇO</p><h2>Por onde vamos?</h2></div>
+          <p class="section-aside">Escolha o que faz sentido para hoje.</p>
+        </div>
+        <div class="feature-grid">
+          <button class="feature-card study-feature" type="button" data-view="study">
+            <span class="feature-icon">✳</span><span class="feature-arrow">↗</span>
+            <span class="feature-title">Estudar com calma</span>
+            <span class="feature-copy">Uma questão por vez, sem cronômetro e com explicações para aprender no caminho.</span>
+            <span class="feature-foot">MODO ESTUDO <span>→</span></span>
+          </button>
+          <button class="feature-card sim-feature" type="button" data-view="simulator">
+            <span class="feature-icon">◷</span><span class="feature-arrow">↗</span>
+            <span class="feature-title">Fazer um simulado</span>
+            <span class="feature-copy">Pratique o ritmo da prova, acompanhe seu tempo e revise antes de finalizar.</span>
+            <span class="feature-foot">MODO SIMULADO <span>→</span></span>
+          </button>
+          <button class="feature-card bank-feature" type="button" data-view="bank">
+            <span class="feature-icon">▤</span><span class="feature-arrow">↗</span>
+            <span class="feature-title">Explorar questões</span>
+            <span class="feature-copy">Encontre questões por disciplina, conteúdo, vestibular e nível.</span>
+            <span class="feature-foot">BANCO DE QUESTÕES <span>→</span></span>
+          </button>
+        </div>
+
+        <div class="home-bottom">
+          <article class="quote-card"><span class="quote-mark">“</span><div><p id="home-message">Aprender não é uma corrida. Cada pequeno passo também conta.</p><span>UM LEMBRETE PARA HOJE</span></div><span class="quote-leaf">✿</span></article>
+          <article class="mini-progress">
+            <div class="mini-progress-heading"><div><p class="eyebrow">SEU CAMINHO</p><h3>Progresso até aqui</h3></div><button class="icon-link" type="button" data-view="performance" aria-label="Ver meu progresso">↗</button></div>
+            <div class="mini-stats"><div><strong id="home-answered">0</strong><span>questões vistas</span></div><div><strong id="home-accuracy">—</strong><span>de aproveitamento</span></div></div>
+            <button type="button" class="inline-link" data-view="performance">Acompanhar meu progresso <span>→</span></button>
+          </article>
+        </div>
+        <p class="demo-notice">As questões disponíveis neste início são demonstrativas e não representam questões oficiais de provas anteriores.</p>
+      </section>
+
+      <section class="view" id="view-study" aria-labelledby="study-title">
+        <div class="page-heading"><p class="eyebrow">SEM PRESSA, SEM CRONÔMETRO</p><h1 id="study-title">Modo estudo</h1><p>Aprenda uma questão de cada vez. Seu progresso fica salvo neste dispositivo.</p></div>
+        <div class="filter-panel">
+          <label>Vestibular<select id="study-exam"><option value="all">Todos</option><option>ENEM</option><option>UEL</option><option>UEM</option><option>UENP</option><option value="Demonstrativa">Questões demonstrativas</option></select></label>
+          <label>Disciplina<select id="study-subject"><option value="all">Todas as disciplinas</option></select></label>
+          <button class="button button-primary" type="button" data-action="start-study">Começar sessão <span>→</span></button>
+        </div>
+        <div id="study-area" class="study-area"></div>
+      </section>
+
+      <section class="view" id="view-simulator" aria-labelledby="sim-title">
+        <div class="page-heading"><p class="eyebrow">NO SEU RITMO, COM TEMPO DE PROVA</p><h1 id="sim-title">Simulados</h1><p>Uma experiência de prova simplificada, com espaço para revisar antes de encerrar.</p></div>
+        <div id="sim-setup" class="setup-card">
+          <div class="setup-intro"><span class="setup-icon">◷</span><div><h2>Prepare seu simulado</h2><p>Escolha como quer praticar hoje. O tempo só começa quando você iniciar.</p></div></div>
+          <div class="setup-fields">
+            <label>Vestibular<select id="sim-exam"><option>ENEM</option><option>UEL</option><option>UEM</option><option>UENP</option></select></label>
+            <label>Número de questões<select id="sim-count"><option value="5">5 questões</option><option value="10">10 questões</option><option value="15">15 questões</option></select></label>
+          </div>
+          <fieldset class="subject-picker"><legend>Disciplinas</legend><div id="sim-subjects" class="checkbox-grid"></div></fieldset>
+          <p class="demo-notice">Este simulado usa questões demonstrativas, não questões oficiais do vestibular selecionado.</p>
+          <button class="button button-primary" type="button" data-action="start-sim">Iniciar simulado <span>→</span></button>
+          <div id="sim-resume" class="resume-banner" hidden></div>
+        </div>
+        <div id="sim-area" class="sim-area"></div>
+      </section>
+
+      <section class="view" id="view-bank" aria-labelledby="bank-title">
+        <div class="page-heading"><p class="eyebrow">CURIOSIDADE TAMBÉM É ESTUDO</p><h1 id="bank-title">Banco de questões</h1><p>Explore as questões demonstrativas disponíveis e escolha um tema para praticar.</p></div>
+        <div class="filter-panel bank-filters">
+          <label>Vestibular<select id="bank-exam"><option value="all">Todos</option><option>ENEM</option><option>UEL</option><option>UEM</option><option>UENP</option><option value="Demonstrativa">Questões demonstrativas</option></select></label>
+          <label>Disciplina<select id="bank-subject"><option value="all">Todas as disciplinas</option></select></label>
+          <label>Conteúdo<select id="bank-topic"><option value="all">Todos os conteúdos</option></select></label>
+          <label>Ano<select id="bank-year"><option value="all">Todos os anos</option><option value="demo">Sem ano · demonstrativas</option></select></label>
+          <label>Nível<select id="bank-level"><option value="all">Todos os níveis</option><option>Introdutório</option><option>Intermediário</option><option>Avançado</option></select></label>
+        </div>
+        <div class="bank-summary"><span id="bank-count">0 questões</span><span>Material demonstrativo, sem atribuição a provas oficiais</span></div>
+        <div id="bank-list" class="bank-list"></div>
+      </section>
+
+      <section class="view" id="view-performance" aria-labelledby="performance-title">
+        <div class="page-heading"><p class="eyebrow">CADA PASSO FAZ PARTE DA JORNADA</p><h1 id="performance-title">Meu progresso</h1><p>Acompanhe sua prática com gentileza. Os dados ficam salvos só neste dispositivo.</p></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">QUESTÕES RESPONDIDAS</span><strong id="stat-answered">0</strong><span class="stat-foot">em todas as modalidades</span></article>
+          <article class="stat-card"><span class="stat-label">ACERTOS</span><strong id="stat-correct">0</strong><span class="stat-foot">respostas compreendidas</span></article>
+          <article class="stat-card"><span class="stat-label">RESPOSTAS INCORRETAS</span><strong id="stat-incorrect">0</strong><span class="stat-foot">oportunidades de aprender</span></article>
+          <article class="stat-card"><span class="stat-label">APROVEITAMENTO</span><strong id="stat-accuracy">—</strong><span class="stat-foot">de respostas corretas</span></article>
+          <article class="stat-card"><span class="stat-label">SIMULADOS</span><strong id="stat-sims">0</strong><span class="stat-foot">experiências concluídas</span></article>
+        </div>
+        <div class="performance-grid">
+          <article class="chart-card"><div class="card-heading"><div><p class="eyebrow">UM OLHAR POR ÁREA</p><h2>Questões por disciplina</h2></div><span class="chart-legend"><i></i>Acertos</span></div><div id="subject-chart" class="subject-chart"></div></article>
+          <article class="recommendation-card"><span class="recommendation-icon">✿</span><p class="eyebrow">UMA SUGESTÃO, SEM COBRANÇA</p><h2 id="recommendation-title">Seu espaço de aprendizado</h2><p id="recommendation-copy">Responda algumas questões para receber uma sugestão de estudo baseada na sua prática.</p><button class="inline-link" type="button" data-action="recommend-study">Explorar questões <span>→</span></button></article>
+        </div>
+        <article class="history-card"><div class="card-heading"><div><p class="eyebrow">SEU CAMINHO, REGISTRADO</p><h2>Histórico de simulados</h2></div></div><div id="sim-history"></div></article>
+        <article class="history-card"><div class="card-heading"><div><p class="eyebrow">APRENDER COM CADA TENTATIVA</p><h2>Questões para rever</h2></div></div><div id="review-list"></div></article>
+      </section>
+
+      <footer class="page-footer"><span>feito com cuidado <span aria-hidden="true">✿</span></span><span>Seu progresso pertence a você.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog" class="confirm-dialog"><form method="dialog"><span class="dialog-icon">↺</span><h2 id="dialog-title">Tem certeza?</h2><p id="dialog-copy">Essa ação não pode ser desfeita.</p><div class="dialog-actions"><button class="button button-quiet" value="cancel">Voltar</button><button class="button button-primary" id="dialog-confirm" value="confirm">Confirmar</button></div></form></dialog>
+</body>
+</html>
